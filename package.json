@@ -1,0 +1,17 @@
+{
+  "name": "cnct-hubspot-contact-utility",
+  "version": "1.0.0",
+  "description": "Convert CNCT CRM leads into HubSpot contact payloads.",
+  "type": "commonjs",
+  "main": "src/cnctLeadToHubSpotContact.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "cnct",
+    "hubspot",
+    "crm",
+    "lead"
+  ],
+  "license": "UNLICENSED"
+}
